@@ -41,14 +41,15 @@ activities.
 This is a new trend in AI applications: Agents do not simply answer questions,
 but can perform tasks on their own. While this makes it possible to have them
 work as research assistents, it also opens up new risks and complications users
-should be aware of. We will exploree this in detail during the workshop.
+should be aware of. We will explore this in more detail during the workshop.
 
+One experiment from April/May 2026 about using agentic AI involved asking the agent to read through all 12000 of the Kanseki Repository and write summaries for texts, sections and divisions. It took about a month to complete; details are at [Ask Bunkankun](https://ask.bunkankun.org). 
 
 </details>
 
 ## What to expect
 
-The instructors all have a Buddhist Studies background, mostly from the East Asian traditions. Many of the topics we introduce do apply to research questions in neighboring fields as well, so if you are interested in different Buddhist traditions, or other topics in East Asian Studies, this might still be interesting to you. 
+The instructors all do work in Buddhist Studies, mostly in the East Asian traditions. Many of the topics we introduce do apply to research questions in neighboring fields as well, so if you are interested in different Buddhist traditions, or other topics in East Asian Studies, this might still be interesting to you. 
 
 ## Practicalities
 
