@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+<div class="hero">
+  <div class="wrap">
+    <h1>{{ ui.instructors }}</h1>
+    <p class="intro">{{ ui.instructors_intro }}</p>
+  </div>
+</div>
+<div class="wrap instructor-list">
+  {% for instructor in site.data.instructors %}
+    {% assign profile = instructor[page.lang] %}
+    <article class="instructor-card" id="{{ instructor.id | escape }}">
+      {% if instructor.photo %}
+        <img class="instructor-photo" src="{{ instructor.photo | relative_url }}" alt="" width="240" height="240" loading="lazy" decoding="async">
+      {% endif %}
+      <div>
+        <h2>{{ profile.name | escape }}</h2>
+        {% if profile.affiliation %}<p class="instructor-affiliation">{{ profile.affiliation | escape }}</p>{% endif %}
+        {{ profile.bio | markdownify }}
+      </div>
+    </article>
+  {% else %}
+    <p>{{ ui.instructors_pending }}</p>
+  {% endfor %}
+</div>

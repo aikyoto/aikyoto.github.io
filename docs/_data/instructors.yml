@@ -1,0 +1,64 @@
+# Add one entry per person in display order. Use an approved portrait.
+# Replace the empty list below with entries following this example.
+#
+# - id: given-family
+#   photo: /assets/images/instructors/given-family.webp
+#   en:
+#     name: Given Family
+#     affiliation: University or institution
+#     bio: >-
+#       Two or three sentences about the instructor's research and work.
+#   ja:
+#     name: 氏名
+#     affiliation: 所属機関
+#     bio: >-
+#       研究分野や活動について、短い略歴を記載します。
+- id: marcus-bingenheimer
+  photo: /assets/images/marcus-bingenheimer.jpeg
+  en:
+    name: Marcus Bingenheimer
+    affiliation: Temple University
+    bio: >-
+     Marcus Bingenheimer 馬德偉 is Professor of History at Temple University. He taught Buddhist Studies and Digital Humanities for six years in Taiwan, and held visiting positions at universities in Korea, Japan, France, Thailand, and Singapore. Since 2001, he has been involved in numerous projects concerning the digitization of Buddhist culture. His main research interests are Buddhist history and historiography, early sūtra literature, and how to apply computational approaches to research in the Humanities. He has written and edited a handful of books and some seventy peer-reviewed articles.  Currently, he is working on the religious geography of east and southeast Asia, Buddhist networks, and how to use LLMs in Buddhist Studies.
+  ja:
+    name: マルクス・ビンゲンハイマー
+    affiliation: テンプル大学
+    bio: >-
+     マルクス・ビンゲンハイマー（Marcus Bingenheimer、馬德偉）はテンプル大学歴史学教授。台湾で6年間にわたり仏教学とデジタル人文学を教え、韓国、日本、フランス、タイ、シンガポールの大学で客員教員を歴任した。2001年以来、仏教文化のデジタル化に関わる数多くのプロジェクトに参画している。主な研究関心は、仏教史と仏教史学史、初期仏教経典、および人文学研究への計算機的手法の応用にある。これまでに数冊の著書・編著と約70本の査読付き論文を発表している。現在は、東アジア・東南アジアの宗教地理学、仏教の人的ネットワーク、および仏教学における大規模言語モデル（LLM）の活用に関する研究に取り組んでいる。
+- id: joey-hung
+  photo: /assets/images/instructors/joey-hung-square.webp
+  en:
+    name: Jen Jou HUNG
+    affiliation: Dharma Drum Institute of Liberal Arts
+    bio: >-
+      Jen Jou (aka “Joey”) HUNG 洪振洲 was born in Taiwan. He earned his Ph.D. in Information Management from National Taiwan University of Science and Technology. He is currently a full-time professor in the Department of Buddhist Studies at Dharma Drum Institute of Liberal Arts, where he also serves as the Director of the Library and Information Center. Additionally, he holds the position of Executive Director of the CBETA Foundation. Dr. Hung actively participates in various digital archiving projects led by Dharma Drum Institute of Liberal Arts. His research interests include analysis of translators of Chinese Buddhist texts, construction of digital archiving projects, development of digital humanities research resources, and the application of AI in Buddhist studies.
+  ja:
+    name: 洪振洲
+    affiliation: 法鼓文理学院
+    bio: >-
+      洪振洲（Jen Jou HUNG、通称 Joey）は台湾生まれ。国立台湾科技大学にて情報管理学の博士号を取得した。現在、法鼓文理学院仏教学系の専任教授を務めるとともに、同学院の図書情報センター長を兼任している。また、CBETA基金会の執行長も務めている。法鼓文理学院が主導するさまざまなデジタルアーカイブ事業に積極的に参画している。主な研究関心は、漢訳仏典の訳者分析、デジタルアーカイブの構築、デジタル人文学のための研究資源の開発、および仏教学への人工知能（AI）の応用にある。
+- id: alexander-oneill
+  photo: /assets/images/alexander-oneill.jpeg
+  en:
+    name: Alexander James O'Neill
+    affiliation: Musashino University, Tokyo
+    bio: >-
+      Alexander O'Neill is an assistant professor at Musashino University, Tokyo, affiliated with the Institute for Buddhist Culture. He received his PhD from the University of Toronto, where his dissertation focused on sūtra worship in Newar Buddhism. His research spans Mahāyāna Buddhist literature, Newar Buddhism, Jōdo Shinshū, and Buddhist philology, drawing on Newar, Sanskrit, Pali, Classical Chinese, Classical Japanese, and Tibetan sources. His digital work includes handwritten text recognition for Nepalese Buddhist manuscripts and tools for studying and translating Buddhist texts.
+
+  ja:
+    name: オニール・アレクサンダー・ジェームス
+    affiliation: 武蔵野大学
+    bio: >-
+      アレクサンダー・オニール（Alexander O'Neill）は、東京の武蔵野大学助教、同大学仏教文化研究所所属。トロント大学にて、ネワール仏教における経典崇拝を主題とする博士論文で博士号を取得した。ネワール語、サンスクリット語、パーリ語、漢文、日本古典語、チベット語の文献資料に基づき、大乗仏教文献、ネワール仏教、浄土真宗、仏教文献学にわたる幅広い研究を行っている。デジタル技術を活用した研究にも取り組み、ネパールの仏教写本を対象とした手書き文字認識や、仏教文献の研究・翻訳を支援するツールの開発を進めている。
+- id: christian-wittern
+  photo: /assets/images/christian-wittern.jpg
+  en:
+    name: Christian Wittern
+    affiliation: Kyoto University, Institute for Research in Humanities
+    bio: >-
+        Christian Wittern 維習安 was born in Germany, where he began the study of Buddhism and Chinese Culture, later to be continued in Hangzhou (China), and Kyoto (Japan); concluded with a PhD from Göttingen University (Germany). He is interested in applying methods of Information Technology to the research of premodern Chinese culture. He was a founding member of CBETA (Chinese Buddhist Electronic Text Association), participated in the work of the Text Encoding Initiative (TEI) and is now Professor at the Center for Innovative Informatics of the Humanities, Kyoto University, Japan. He is proprietor of the Kanseki Repository (kanripo.org) and Technical Editor of the Thesaurus Linguae Sericae (TLS, hxwd.org).
+  ja:
+    name: ウィッテルン，クリスティアン
+    affiliation: 京都大学人文科学研究所
+    bio: >-
+      クリスティアン・ヴィッテルン（Christian Wittern）はドイツ生まれ。母国で仏教および中国文化の研究を始め、その後、中国の杭州、日本の京都で研究を続け、ドイツのゲッティンゲン大学で博士号を取得した。前近代中国の文化研究に情報技術の手法を応用することに関心を寄せている。中華電子佛典協會（CBETA）の設立に携わり、テキスト符号化イニシアティブ（Text Encoding Initiative、TEI）の活動にも参画した。現在、京都大学人文科学研究所附属人文情報学創新センター教授。漢籍リポジトリ（Kanseki Repository、kanripo.org）を主宰し、漢学文典（Thesaurus Linguae Sericae、TLS、hxwd.org）の技術編集責任者を務めている。

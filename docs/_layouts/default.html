@@ -1,0 +1,46 @@
+{%- assign ui = site.data.ui[page.lang] -%}
+{%- assign prefix = "" -%}
+{%- if page.lang == "ja" -%}{%- assign prefix = "/ja" -%}{%- endif -%}
+{%- assign home_url = prefix | append: "/" -%}
+{%- assign instructors_url = prefix | append: "/instructors/" -%}
+{%- assign events = "workshop,symposium" | split: "," -%}
+{%- assign title = ui.home_title -%}
+{%- if page.event -%}
+  {%- assign event = site.data[page.event][page.lang] -%}
+  {%- assign title = event.title -%}
+{%- elsif page.layout == "instructors" -%}
+  {%- assign title = ui.instructors -%}
+{%- endif -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title | escape }} · {{ ui.home }}</title>
+  <link rel="alternate" hreflang="en" href="{{ page.english_url | relative_url }}">
+  <link rel="alternate" hreflang="ja" href="{{ page.japanese_url | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">{{ ui.skip }}</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ home_url | relative_url }}"{% if page.url == home_url %} aria-current="page"{% endif %}>{{ ui.home }}</a>
+      <nav class="events" aria-label="{{ ui.navigation }}">
+        {% for id in events %}
+          {% assign event_url = prefix | append: "/" | append: id | append: "/" %}
+          <a href="{{ event_url | relative_url }}"{% if page.event == id %} aria-current="page"{% endif %}>{{ site.data[id][page.lang].kind }}</a>
+        {% endfor %}
+        <a href="{{ instructors_url | relative_url }}"{% if page.url == instructors_url %} aria-current="page"{% endif %}>{{ ui.instructors }}</a>
+      </nav>
+      <nav class="languages" aria-label="{{ ui.languages }}">
+        <a lang="en" hreflang="en" href="{{ page.english_url | relative_url }}"{% if page.lang == "en" %} aria-current="page"{% endif %}>English</a>
+        <a lang="ja" hreflang="ja" href="{{ page.japanese_url | relative_url }}"{% if page.lang == "ja" %} aria-current="page"{% endif %}>日本語</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    {{ content }}
+  </main>
+</body>
+</html>

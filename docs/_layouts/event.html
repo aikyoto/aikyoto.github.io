@@ -1,0 +1,93 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+{% assign data = site.data[page.event] %}
+{% assign event = data[page.lang] %}
+{% assign related_id = "workshop" %}
+{% if page.event == "workshop" %}{% assign related_id = "symposium" %}{% endif %}
+{% assign related = site.data[related_id] %}
+{% assign related_url = "/" | append: related_id | append: "/" %}
+{% if page.lang == "ja" %}{% assign related_url = related_url | prepend: "/ja" %}{% endif %}
+<div class="hero hero-event hero-{{ page.event }}">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="meta">{{ event.kind }} <span aria-hidden="true">·</span> <time datetime="{{ data.date }}">{% include date.html date=data.date %}</time></p>
+      <h1>{{ event.title | escape }}</h1>
+      {% if event.venue %}<p class="venue-line">{{ event.venue }}</p>{% endif %}
+      <div class="intro">{{ content }}</div>
+    </div>
+    {% include artwork.html event=page.event %}
+  </div>
+</div>
+<div class="wrap event-details">
+  {% if data.program or data.speakers or event.venue or event.attendance %}
+    <nav class="section-links" aria-label="{{ ui.navigation }}">
+      {% if data.program %}<a href="#program">{{ ui.program }}</a>{% endif %}
+      {% if data.speakers %}<a href="#speakers">{{ ui.speakers }}</a>{% endif %}
+      {% if event.venue %}<a href="#venue">{{ ui.venue }}</a>{% endif %}
+      {% if event.attendance %}<a href="#attendance">{{ ui.attendance }}</a>{% endif %}
+    </nav>
+  {% endif %}
+  {% if data.program %}
+    <section id="program">
+      <h2>{{ ui.program }}</h2>
+      <p>{{ ui.timezone }}</p>
+      <ol class="program">
+        {% for session in data.program %}
+          <li>
+            <span class="slot-time"><time datetime="{{ session.start }}">{{ session.start }}</time>{% if session.end %}–<time datetime="{{ session.end }}">{{ session.end }}</time>{% endif %}</span>
+            <div>
+              <strong>{{ session[page.lang].title | escape }}</strong>
+              {% if session.speakers %}
+                <ul class="session-speakers">
+                  {% for speaker in session.speakers %}
+                    <li><a href="#speaker-{{ speaker }}">{{ data.speakers[speaker][page.lang].name | escape }}</a></li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endif %}
+  {% if data.speakers %}
+    <section id="speakers">
+      <h2>{{ ui.speakers }}</h2>
+      {% for entry in data.speakers %}
+        {% assign speaker = entry[1][page.lang] %}
+        <article class="speaker" id="speaker-{{ entry[0] }}">
+          <h3>{{ speaker.name | escape }}</h3>
+          {% if speaker.affiliation %}<p>{{ speaker.affiliation | escape }}</p>{% endif %}
+          {% if speaker.talk %}<p><strong>{{ speaker.talk | escape }}</strong></p>{% endif %}
+          {% if speaker.abstract %}
+            <details>
+              <summary>{{ ui.abstract }}</summary>
+              {{ speaker.abstract | markdownify }}
+            </details>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
+  {% if event.venue %}
+    <section id="venue">
+      <h2>{{ ui.venue }}</h2>
+      <p>{{ event.venue }}</p>
+      {% if event.directions %}{{ event.directions | markdownify }}{% endif %}
+      {% if event.venue_url %}<p><a href="{{ event.venue_url | escape }}">{{ ui.access }}</a></p>{% endif %}
+    </section>
+  {% endif %}
+  {% if event.attendance %}
+    <section id="attendance">
+      <h2>{{ ui.attendance }}</h2>
+      {{ event.attendance | markdownify }}
+      {% if event.registration_url %}<p><a class="button" href="{{ event.registration_url | escape }}">{{ ui.register }}</a></p>{% endif %}
+    </section>
+  {% endif %}
+  <aside class="related">
+    <p class="meta">{{ ui.related }} <span aria-hidden="true">·</span> <time datetime="{{ related.date }}">{% include date.html date=related.date %}</time></p>
+    <a href="{{ related_url | relative_url }}">{{ related[page.lang].title | escape }}</a>
+  </aside>
+</div>

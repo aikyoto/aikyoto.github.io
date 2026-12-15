@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+{% assign prefix = "" %}
+{% if page.lang == "ja" %}{% assign prefix = "/ja" %}{% endif %}
+{% assign events = "workshop,symposium" | split: "," %}
+<div class="hero hero-home">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="meta">{{ ui.city_date }}</p>
+      <h1>{{ ui.home_title }}</h1>
+      <div class="intro">{{ content }}</div>
+    </div>
+    {% include artwork.html event="workshop" %}
+  </div>
+</div>
+<div class="wrap event-list">
+  {% for id in events %}
+    {% assign data = site.data[id] %}
+    {% assign event = data[page.lang] %}
+    {% assign event_url = prefix | append: "/" | append: id | append: "/" %}
+    <article class="event-card event-card-{{ id }}">
+      <p class="meta">{{ event.kind }} <span aria-hidden="true">·</span> <time datetime="{{ data.date }}">{% include date.html date=data.date %}</time></p>
+      <h2><a href="{{ event_url | relative_url }}">{{ event.title | escape }} <span class="event-arrow" aria-hidden="true">→</span></a></h2>
+      {% if event.venue %}<p>{{ event.venue }}</p>{% endif %}
+    </article>
+  {% endfor %}
+</div>
