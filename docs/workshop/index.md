@@ -28,7 +28,21 @@ not so much focus on presentation of research or creating publishable data, but
 rather on the research workflow itself, how the daily work of the researcher can
 benefit from AI.
 
-John Unsworth, in an influential talk at a King's College Symposium in 2000  (https://people.brandeis.edu/~unsworth/Kings.5-00/primitives.html) identified seven scholarly primitives of scholarly activity in the Humanities: **Discovering**, **Annotating**, **Comparing**, **Referring**, **Sampling**, **Illustrating**, **Representing**.  All of these can now be usefully enhanced using agentic AI, but of course this application is not limited to these activities. 
+John Unsworth, in an influential talk at a King's College Symposium in 2000
+(https://people.brandeis.edu/~unsworth/Kings.5-00/primitives.html) identified
+seven scholarly primitives of scholarly activity in the Humanities:
+**Discovering**, **Annotating**, **Comparing**, **Referring**, **Sampling**,
+**Illustrating**, **Representing**. All of these can now be usefully enhanced
+using agentic AI, but of course this application is not limited to these
+activities.
+
+### Agentic AI
+
+This is a new trend in AI applications: Agents do not simply answer questions,
+but can perform tasks on their own. While this makes it possible to have them
+work as research assistents, it also opens up new risks and complications users
+should be aware of. We will exploree this in detail during the workshop.
+
 
 </details>
 
@@ -53,13 +67,14 @@ apply anyway and let us make our decision.
 
 Please register using this form <URL> by Jan. 31, 2027.
 
-The participation is free of charge, but you will have to pay for travel and
+The participation is free of charge, but you will have to pay for travel to Kyoto and
 stay (for bursaries see below).
 
 We will review the applications after the registration closes and will then
 decide on who we can invite. We will strive for diversitity and select the
-applicants we expect to be able to benefit mostly from participations.
-Nevertheless, if you are interested, we encourage you to register early.
+applicants we expect to be able to benefit mostly from participating.
+
+Nevertheless, if you are interested, we encourage you to register as early as possible.
 
 There will be questions about your research interests and topic in the
 registration form and we will try to cater for as much as we can. 
@@ -79,6 +94,11 @@ this, please indicate so during registration.
 
 - 2027-01-31: Registration closes 
   - Notification of acceptance will be sent out within a after week
-- During February we will be in contact with you as we develop the workshop materials and will allow you to download and prepare in advance 
-- 2027-03-05 
-  - Morning and afternoon sessions.  At the moment, we plan to give a short general introduction and then have hands-on sessions on topics such as running models on your own device, using agentic AI 
+- In February we will be in contact with you as we develop the workshop materials to download and to prepare in advance 
+- 2027-03-05 Workshop 9 AM to 5 PM
+  - Morning and afternoon sessions.
+  - At the moment, we plan to give a short general introduction and then have
+    hands-on sessions on topics such as running models on your own device, using
+    agentic AI for common research tasks etc.
+
+(more details to come)

@@ -6,4 +6,7 @@ english_url: /
 japanese_url: /ja/
 ---
 
-Two associated events in Kyoto explore how AI is shaping research methods in Buddhist studies and related fields.
+Two days in Kyoto to explore and experience how AI is shaping research methods in Buddhist studies and related fields.
+
+Hosted by the *Center for Innovative Informatics for the Humanities, Kyoto University*
+and the Grant-in-Aid for Specially Promoted Research *"Compilation of the New Tripitaka as a Digital Research Infrastructure"* (JP25H00001)
