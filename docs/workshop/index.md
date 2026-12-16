@@ -17,10 +17,10 @@ This hands-on workshop explores how AI can support the day-to-day work of resear
 We are witnessing a rapid change in almost all corners of society with changes
 induced by AI, and research in Humanities is no exemption. The release of
 ChatGPT in 2022 almost immediately made this a household name, but the advent of
-agentic AI in 2025 and its rapid application in many fields has arguably an even
-bigger impact.
+agentic AI in 2025 and its almost immediate application in many fields has
+arguably an even bigger impact.
 
-In this two day Workshop and Symposium, we will assemble some of the leading
+In these two days of Workshop and Symposium, we will assemble some of the leading
 experts and practicioners of AI in Buddhist Studies and interested graduate
 students and early career researchers to explore in a practical way how this
 changed landscape impacts individual and collective research agendas. We will
@@ -28,13 +28,33 @@ not so much focus on presentation of research or creating publishable data, but
 rather on the research workflow itself, how the daily work of the researcher can
 benefit from AI.
 
-John Unsworth, in an influential talk at a King's College Symposium in 2000
-(https://people.brandeis.edu/~unsworth/Kings.5-00/primitives.html) identified
-seven scholarly primitives of scholarly activity in the Humanities:
-**Discovering**, **Annotating**, **Comparing**, **Referring**, **Sampling**,
-**Illustrating**, **Representing**. All of these can now be usefully enhanced
-using agentic AI, but of course this application is not limited to these
-activities.
+John Unsworth, in an
+[influential](https://people.brandeis.edu/~unsworth/Kings.5-00/primitives.html)
+talk at a King's College Symposium in 2000 identified seven primitives of
+scholarly activity in the Humanities: **Discovering**, **Annotating**,
+**Comparing**, **Referring**, **Sampling**, **Illustrating**, **Representing**.
+All of these can now be usefully enhanced using agentic AI, but of the
+application does not stop there.
+
+### Local Models
+
+As we are witnessing daily in the news, the rapid adoption of AI has enormous
+geo-political, economical and social consequences in addition to the severe
+damage the unimpeded construction of data centers does to our natural
+environment through energy thirst, water and land use and waste of materials.
+While subscriptions even to powerful frontier models are still reasonably
+priced, the costs are increasing and will continue to do so. On top of that,
+they expose the users to data leaks and the loss of privacy.
+
+While this is not reported in the news, many of the tasks AI is asked to perform
+do not require the most powerful models, but can be achieved by models that can
+be downloaded free of charge and run on a users own hardware. There are tens of
+thousands of models, that can be run locally, many of them specialized for
+specific use cases.
+
+In this workshop, we will show how to install such models on your own laptops
+and give some examples of the tasks that can be performed.  
+
 
 ### Agentic AI
 
@@ -43,7 +63,10 @@ but can perform tasks on their own. While this makes it possible to have them
 work as research assistents, it also opens up new risks and complications users
 should be aware of. We will explore this in more detail during the workshop.
 
-One experiment from April/May 2026 about using agentic AI involved asking the agent to read through all 12000 of the Kanseki Repository and write summaries for texts, sections and divisions. It took about a month to complete; details are at [Ask Bunkankun](https://ask.bunkankun.org). 
+One experiment from April/May 2026 about using agentic AI involved asking the
+agent to read through all 12000 of the Kanseki Repository and write summaries
+for texts, sections and divisions. It took about a month to complete; details
+are at [Ask Bunkankun](https://ask.bunkankun.org).
 
 </details>
 
