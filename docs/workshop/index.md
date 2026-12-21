@@ -76,7 +76,12 @@ The instructors all do work in Buddhist Studies, mostly in the East Asian tradit
 
 ## Practicalities
 
+Instruction will be in English and Japanese.
+
 There are 15 seats available for this workshop. The application deadline is January 31, 2027.
+
+<p><a class="button" href="https://forms.gle/CA984RZuTNcXLmQ37">Apply for the workshop</a></p>
+
 
 <details class="read-more" markdown="1">
 <summary>Read more about applications and bursaries</summary>
@@ -89,7 +94,9 @@ apply anyway and let us make our decision.
 
 ### Registration 
 
-Please register using this form <URL> by Jan. 31, 2027.
+Please register using the application form by Jan. 31, 2027.
+
+<p><a class="button" href="https://forms.gle/CA984RZuTNcXLmQ37">Apply for the workshop</a></p>
 
 The participation is free of charge, but you will have to pay for travel to Kyoto and
 stay (for bursaries see below).
