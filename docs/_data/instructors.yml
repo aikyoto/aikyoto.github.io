@@ -13,6 +13,9 @@
 #     affiliation: 所属機関
 #     bio: >-
 #       研究分野や活動について、短い略歴を記載します。
+
+#  photo: /assets/images/gaetan-rappo.jpg
+
 - id: marcus-bingenheimer
   photo: /assets/images/marcus-bingenheimer.jpeg
   en:
@@ -50,6 +53,20 @@
     affiliation: 武蔵野大学
     bio: >-
       アレクサンダー・オニール（Alexander O'Neill）は、東京の武蔵野大学助教、同大学仏教文化研究所所属。トロント大学にて、ネワール仏教における経典崇拝を主題とする博士論文で博士号を取得した。ネワール語、サンスクリット語、パーリ語、漢文、日本古典語、チベット語の文献資料に基づき、大乗仏教文献、ネワール仏教、浄土真宗、仏教文献学にわたる幅広い研究を行っている。デジタル技術を活用した研究にも取り組み、ネパールの仏教写本を対象とした手書き文字認識や、仏教文献の研究・翻訳を支援するツールの開発を進めている。
+
+- id: gaetan-rappo
+  en:
+    name: Gaétan Rappo
+    affiliation: Doshisha University
+    bio: >-
+      Gaétan Rappo is a professor in the Faculty of Culture and Information Science at Doshisha University, Kyoto, and an associate researcher at the École française d'Extrême-Orient. He studied classics and the history of religions at the University of Geneva and received his PhD there in 2014. He then taught at the Research Center for Cultural Heritage and Texts at Nagoya University before moving to Doshisha. He is a historian of medieval Japanese religion and has worked mainly on Shingon Buddhism, the monk Monkan (1278–1357), ritual texts, Shugendō and discourses on heresy. His books include Rhétoriques de l'hérésie dans le Japon médiéval et moderne (2017). His work combines philological study of monastic manuscripts with digital methods such as TEI editions and n-gram analysis. He is currently working on OCR of Siddham script, text reuse detection and the use of LLMs for Japanese Buddhist texts.
+  ja:
+    name: ラポー　ガエタン
+    affiliation: 同志社大学 文化情報学部
+    bio: >-
+      ガエタン・ラッポ(Gaétan Rappo)は、京都の同志社大学文化情報科学部の教授であり、フランス極東学院（École française d'Extrême-Orient）の客員研究員でもある。ジュネーブ大学で古典学および宗教史を学び、2014年に同大学で博士号を取得した。その後、名古屋大学文化遺産・テキスト研究センターで教鞭を執った後、同志社大学に移った。中世日本の宗教史を専門とし、主に真言宗、僧の文観（1278–1357）、儀礼文献、修験道、および異端論に関する研究を行ってきた。著書に『中世および近世日本における異端の修辞学』（2017年）などがある。その研究は、寺院所蔵の写本に対する文献学的調査と、TEI版やn-gram分析といったデジタル手法を融合させたものである。現在は、シッダム文字のOCR処理、テキストの再利用検出、および日本の仏教テキストに対するLLM（大規模言語モデル）の活用に取り組んでいる。
+
+
 - id: christian-wittern
   photo: /assets/images/christian-wittern.jpg
   en:
@@ -58,7 +75,7 @@
     bio: >-
         Christian Wittern 維習安 was born in Germany, where he began the study of Buddhism and Chinese Culture, later to be continued in Hangzhou (China), and Kyoto (Japan); concluded with a PhD from Göttingen University (Germany). He is interested in applying methods of Information Technology to the research of premodern Chinese culture. He was a founding member of CBETA (Chinese Buddhist Electronic Text Association), participated in the work of the Text Encoding Initiative (TEI) and is now Professor at the Center for Innovative Informatics of the Humanities, Kyoto University, Japan. He is proprietor of the Kanseki Repository (kanripo.org) and Technical Editor of the Thesaurus Linguae Sericae (TLS, hxwd.org).
   ja:
-    name: ウィッテルン，クリスティアン
+    name: ウィッテルン　クリスティアン
     affiliation: 京都大学人文科学研究所
     bio: >-
       クリスティアン・ヴィッテルン（Christian Wittern）はドイツ生まれ。母国で仏教および中国文化の研究を始め、その後、中国の杭州、日本の京都で研究を続け、ドイツのゲッティンゲン大学で博士号を取得した。前近代中国の文化研究に情報技術の手法を応用することに関心を寄せている。中華電子佛典協會（CBETA）の設立に携わり、テキスト符号化イニシアティブ（Text Encoding Initiative、TEI）の活動にも参画した。現在、京都大学人文科学研究所附属人文情報学創新センター教授。漢籍リポジトリ（Kanseki Repository、kanripo.org）を主宰し、漢学文典（Thesaurus Linguae Sericae、TLS、hxwd.org）の技術編集責任者を務めている。
